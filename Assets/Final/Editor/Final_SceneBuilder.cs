@@ -82,8 +82,7 @@ public static class Final_SceneBuilder
 
         // 중간 코멘트 반영 (장면 분위기)
         Moonlight(pav);
-        GameObject glowPath = GameObject.Find("Mid_GlowPath");
-        if (glowPath != null) glowPath.SetActive(false);   // C-405: 현대적으로 보이던 흰빛 길 조명
+        // 중간의 길 조명(Mid_GlowPath)은 그대로 둠
 
         // 요구 항목
         GameObject chest = BuildChest(root, props, entrance);
