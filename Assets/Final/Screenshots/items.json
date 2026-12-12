@@ -1,0 +1,15 @@
+[
+  {"label": "[기말] 코드 메시: 점술 도구 함", "x": 0.465, "y": 0.666, "visible": true},
+  {"label": "[기말] ⑥ 곡면 메시: 별자리 두루마리", "x": 0.492, "y": 0.564, "visible": true},
+  {"label": "[기말] ProBuilder 메시: 청사초롱", "x": 0.471, "y": 0.331, "visible": true},
+  {"label": "[기말] ⑤ 조명 2: 비단 초롱 툰 (Half Lambert, 단계 수 계산, 투과광)", "x": 0.713, "y": 0.269, "visible": true},
+  {"label": "[기말] ⑤ 조명 1: 달빛 림 놋쇠 (Blinn-Phong + 림 + 보조광)", "x": 0.415, "y": 0.333, "visible": true},
+  {"label": "[기말] 심화: 데칼: 기둥의 부적과 입구 바닥의 별자리 원", "x": 0.343, "y": 0.501, "visible": true},
+  {"label": "[기말] 심화: 포스트프로세싱: Final_Profile (달밤 색보정, 남색 비네트, 쪽빛·금빛 Split Toning)", "x": 0.526, "y": 0.547, "visible": true},
+  {"label": "[기말] 심화: VFX: 점괘 때 하늘을 가로지르는 별똥별", "x": 0.449, "y": -1.066, "visible": false},
+  {"label": "[기말] ⑥ 카메라 경로: 정자 관측 경로 (Spline 제어점 10개)", "x": 0.526, "y": 0.547, "visible": true},
+  {"label": "[중간] ① 반복문 메시: 혼천의 고리 (토러스)", "x": 0.415, "y": 0.333, "visible": true},
+  {"label": "[중간] ④ 변환: 혼천의 3단 회전 (행렬)", "x": 0.415, "y": 0.333, "visible": true},
+  {"label": "[중간] 추가 요소: ② 래스터화 블랙홀 거울", "x": 0.565, "y": 0.289, "visible": true},
+  {"label": "[중간] 추가 요소: ③ GL 별자리", "x": -0.152, "y": -0.684, "visible": false}
+]
